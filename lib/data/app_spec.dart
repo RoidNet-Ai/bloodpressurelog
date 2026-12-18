@@ -12,6 +12,9 @@ const AppSpec spec = AppSpec(
   seedColor: Color(0xFFB03A48),
   introEn: 'Home readings only help if the technique is right and the record is complete. This app walks the seven-day protocol, stores each reading, and explains what the numbers mean without diagnosing anything.',
   introAr: 'قراءات البيت لا تنفع إلا إذا كانت الطريقة صحيحة والسجل كاملاً. يمشي هذا التطبيق في بروتوكول سبعة أيام ويحفظ كل قراءة ويشرح معنى الأرقام دون تشخيص.',
+  hasSignature: true,
+  signatureTitleEn: 'Seven-day gauge',
+  signatureTitleAr: 'مقياس سبعة أيام',
   reportTitleEn: 'Seven-day average',
   reportTitleAr: 'متوسط سبعة أيام',
   sections: [
