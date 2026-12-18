@@ -13,7 +13,7 @@ class SignatureSection extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final lang = state.lang;
-    final readings = state.entries
+    final readings = state.displayEntries
         .where((entry) => entry.values['systolic'] is num)
         .take(28)
         .toList();
