@@ -5,7 +5,8 @@ Copy is final for both stores. Nothing here is uploaded: the repo only holds the
 ## English
 
 - App name (18 chars): Blood Pressure Log
-- Subtitle / short description (84 chars): Seven-day protocol, correct measuring technique and a clean average for your doctor.
+- App Store subtitle (30 chars): Seven-day protocol and average
+- Play short description (73 chars): Seven-day protocol, correct technique and a clean average for the doctor.
 - Keywords: blood pressure log, blood pressure tracker, bp diary, hypertension log, home blood pressure
 
 Full description:
@@ -20,14 +21,15 @@ The lifestyle section lists what measurably lowers pressure, in order of effect,
 
 The last section is what to bring to the appointment: the average, the highest and lowest readings with times, and the questions about targets, other risk factors and side effects.
 
-Works offline. No account and no cloud: your entries stay on the phone. The free version shows one non-personalised banner ad, and Pro removes it. English and Arabic with full right-to-left layout.
+Works offline. No account and no cloud: your entries stay on the phone. The app carries one non-personalised banner ad, and the lifetime purchase removes it. English and Arabic with full right-to-left layout.
 
 This app records readings and explains standard bands. It is not a medical device, it does not diagnose hypertension, and it does not replace your doctor.
 
 ## Arabic
 
 - App name (12 chars): سجل ضغط الدم
-- Subtitle / short description (56 chars): بروتوكول سبعة أيام وطريقة قياس صحيحة ومتوسط واضح لطبيبك.
+- App Store subtitle (25 chars): بروتوكول سبعة أيام ومتوسط
+- Play short description (56 chars): بروتوكول سبعة أيام وطريقة قياس صحيحة ومتوسط واضح لطبيبك.
 - Keywords: سجل ضغط الدم, قياس الضغط, متابعة الضغط, ضغط الدم المرتفع, جهاز الضغط
 
 Full description:
@@ -42,7 +44,7 @@ Full description:
 
 والقسم الأخير ما تأخذه إلى الموعد: المتوسط وأعلى قراءة وأدناها مع الأوقات وأسئلة عن الهدف وعوامل الخطر الأخرى والأعراض الجانبية.
 
-يعمل دون إنترنت. لا حساب ولا سحابة: تسجيلاتك تبقى على الهاتف. النسخة المجانية تعرض إعلاناً واحداً غير مخصص، وبرو تزيله. بالعربية والإنجليزية مع دعم كامل للاتجاه من اليمين إلى اليسار.
+يعمل دون إنترنت. لا حساب ولا سحابة: تسجيلاتك تبقى على الهاتف. يحمل التطبيق إعلاناً واحداً غير مخصص، والشراء لمرة واحدة يزيله. بالعربية والإنجليزية مع دعم كامل للاتجاه من اليمين إلى اليسار.
 
 يسجّل هذا التطبيق القراءات ويشرح النطاقات المعتادة. ليس جهازاً طبياً ولا يشخّص ارتفاع الضغط ولا يستبدل طبيبك.
 
