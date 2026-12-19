@@ -20,7 +20,7 @@ The lifestyle section lists what measurably lowers pressure, in order of effect,
 
 The last section is what to bring to the appointment: the average, the highest and lowest readings with times, and the questions about targets, other risk factors and side effects.
 
-Works offline. No account, no cloud, no analytics, no ads. English and Arabic with full right-to-left layout.
+Works offline. No account and no cloud: your entries stay on the phone. The free version shows one non-personalised banner ad, and Pro removes it. English and Arabic with full right-to-left layout.
 
 This app records readings and explains standard bands. It is not a medical device, it does not diagnose hypertension, and it does not replace your doctor.
 
@@ -42,7 +42,7 @@ Full description:
 
 والقسم الأخير ما تأخذه إلى الموعد: المتوسط وأعلى قراءة وأدناها مع الأوقات وأسئلة عن الهدف وعوامل الخطر الأخرى والأعراض الجانبية.
 
-يعمل دون إنترنت. لا حساب ولا سحابة ولا تحليلات ولا إعلانات. بالعربية والإنجليزية مع دعم كامل للاتجاه من اليمين إلى اليسار.
+يعمل دون إنترنت. لا حساب ولا سحابة: تسجيلاتك تبقى على الهاتف. النسخة المجانية تعرض إعلاناً واحداً غير مخصص، وبرو تزيله. بالعربية والإنجليزية مع دعم كامل للاتجاه من اليمين إلى اليسار.
 
 يسجّل هذا التطبيق القراءات ويشرح النطاقات المعتادة. ليس جهازاً طبياً ولا يشخّص ارتفاع الضغط ولا يستبدل طبيبك.
 
@@ -59,4 +59,4 @@ Full description:
 
 ## Store declarations
 
-Health declaration: logging and general information, no diagnosis. Data safety: all data on device. Ads: none. Privacy policy required before upload.
+Health declaration: logging and general information, no diagnosis. Data safety: all data on device. Ads: one non-personalised banner, no tracking and no ATT prompt; one lifetime in-app purchase (Pro) removes it and adds the appointment sheet. Privacy policy required before upload.
