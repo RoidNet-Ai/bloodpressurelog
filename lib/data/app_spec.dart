@@ -334,7 +334,7 @@ const AppSpec spec = AppSpec(
       items: [
         Item(
           titleEn: 'White-coat hypertension: high in clinic, normal at home',
-          titleAr: 'ارتفاع المعطف الأبيض: عالٍ في العيادة وطبيعي في البيت',
+          titleAr: 'متلازمة المعطف الأبيض: عالٍ في العيادة وطبيعي في البيت',
           bodyEn: 'It is common and it matters, because treating it means medicating a person whose pressure is fine most of the time. The home series is what settles it.',
           bodyAr: 'شائع ويهم لأن علاجه يعني دواءً لشخص ضغطه جيد معظم الوقت. سلسلة البيت هي ما يحسمه.',
           source: Source('NICE NG136: diagnosis', 'https://www.nice.org.uk/guidance/ng136'),
