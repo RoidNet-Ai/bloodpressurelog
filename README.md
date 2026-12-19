@@ -4,7 +4,7 @@ Blood pressure log with the seven-day home protocol, proper measuring technique 
 
 - Package: `com.roidnet.bloodpressurelog`
 - Name: Blood Pressure Log / سجل ضغط الدم
-- Content: 48 guide entries in English and Arabic, 8 sections, 0 programme weeks, 5 log fields.
+- Content: 48 guide entries in English and Arabic, 8 sections, 0 programme weeks, 8 log fields.
 - Languages: English and Arabic, full RTL, Latin digits.
 - Storage: on device only (shared_preferences). No account, no network calls, no analytics, no ads.
 
