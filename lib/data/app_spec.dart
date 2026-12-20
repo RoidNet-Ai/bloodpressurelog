@@ -27,8 +27,8 @@ const AppSpec spec = AppSpec(
     'كل قراءة بالترتيب مع حساب المتوسطات',
     'السجل كاملاً، لا هذا الأسبوع فقط',
   ],
-  signatureTitleEn: 'Seven-day gauge',
-  signatureTitleAr: 'مقياس سبعة أيام',
+  signatureTitleEn: 'Your average this week',
+  signatureTitleAr: 'متوسطك هذا الأسبوع',
   reportTitleEn: 'Seven-day average',
   reportTitleAr: 'متوسط سبعة أيام',
   sections: [
