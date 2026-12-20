@@ -15,6 +15,7 @@ const AppSpec spec = AppSpec(
   hasSignature: true,
   hasSound: false,
   hasMedicines: false,
+  feminine: false,
   proHeadlineEn: 'No ads, and one page for the GP.',
   proHeadlineAr: 'بلا إعلانات، وصفحة واحدة للطبيب.',
   sheetIntroEn: 'Your readings in order, with the averages worked out the way a clinic reads them.',
