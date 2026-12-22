@@ -37,8 +37,8 @@ const AppSpec spec = AppSpec(
       id: 'measure',
       titleEn: 'Measuring it properly',
       titleAr: 'القياس الصحيح',
-      subtitleEn: '',
-      subtitleAr: '',
+      subtitleEn: 'Most home readings are wrong because of the arm position, the cuff or talking. These six points fix almost all of it.',
+      subtitleAr: 'معظم قراءات البيت خاطئة بسبب وضع الذراع أو الكفة (السوار) أو الكلام. هذه النقاط الست تصلح معظم ذلك.',
       items: [
         Item(
           titleEn: 'Sit still for five minutes first',
@@ -88,8 +88,8 @@ const AppSpec spec = AppSpec(
       id: 'protocol',
       titleEn: 'The seven-day protocol',
       titleAr: 'بروتوكول سبعة أيام',
-      subtitleEn: '',
-      subtitleAr: '',
+      subtitleEn: 'Doctors ask for seven days because it averages out the noise. A single high reading is not a diagnosis and a single normal one is not reassurance.',
+      subtitleAr: 'يطلب الأطباء سبعة أيام لأنها تلغي الضجيج. قراءة عالية واحدة ليست تشخيصاً وقراءة طبيعية واحدة ليست طمأنينة.',
       items: [
         Item(
           titleEn: 'Seven days, two sessions a day',
@@ -139,8 +139,8 @@ const AppSpec spec = AppSpec(
       id: 'numbers',
       titleEn: 'What the numbers mean',
       titleAr: 'ماذا تعني الأرقام',
-      subtitleEn: '',
-      subtitleAr: '',
+      subtitleEn: 'These are the standard bands. They describe a reading, not a person, and the diagnosis is made by a clinician over time.',
+      subtitleAr: 'هذه هي النطاقات المعتادة. تصف قراءة لا شخصاً، والتشخيص يضعه الطبيب على مدى الوقت.',
       items: [
         Item(
           titleEn: 'Below 120 over 80',
@@ -190,8 +190,8 @@ const AppSpec spec = AppSpec(
       id: 'lifestyle',
       titleEn: 'What actually lowers it',
       titleAr: 'ما يخفضه فعلاً',
-      subtitleEn: '',
-      subtitleAr: '',
+      subtitleEn: 'These have measured effects, in roughly this order of size.',
+      subtitleAr: 'لهذه تأثيرات مقاسة وبهذا الترتيب تقريباً في الحجم.',
       items: [
         Item(
           titleEn: 'Less salt, and more potassium',
@@ -241,8 +241,8 @@ const AppSpec spec = AppSpec(
       id: 'doctor',
       titleEn: 'Taking it to the doctor',
       titleAr: 'أخذه إلى الطبيب',
-      subtitleEn: '',
-      subtitleAr: '',
+      subtitleEn: 'A good appointment is a page of numbers and three questions.',
+      subtitleAr: 'الموعد الجيد صفحة أرقام وثلاثة أسئلة.',
       items: [
         Item(
           titleEn: 'Bring the seven-day average',
@@ -292,8 +292,8 @@ const AppSpec spec = AppSpec(
       id: 'devices',
       titleEn: 'Devices, cuffs and the errors they cause',
       titleAr: 'الأجهزة والكفات والأخطاء التي تسببها',
-      subtitleEn: '',
-      subtitleAr: '',
+      subtitleEn: 'The device is part of the measurement. A validated machine with the wrong cuff is a random number generator.',
+      subtitleAr: 'الجهاز جزء من القياس. جهاز معتمد بكفة خاطئة مولّد أرقام عشوائية.',
       items: [
         Item(
           titleEn: 'Validated upper-arm devices only',
@@ -343,8 +343,8 @@ const AppSpec spec = AppSpec(
       id: 'patterns',
       titleEn: 'Patterns that change the diagnosis',
       titleAr: 'أنماط تغيّر التشخيص',
-      subtitleEn: '',
-      subtitleAr: '',
+      subtitleEn: 'Three patterns explain most of the confusing cases.',
+      subtitleAr: 'ثلاثة أنماط تشرح معظم الحالات المحيرة.',
       items: [
         Item(
           titleEn: 'White-coat hypertension: high in clinic, normal at home',
@@ -394,8 +394,8 @@ const AppSpec spec = AppSpec(
       id: 'meds',
       titleEn: 'The medicines, in plain terms',
       titleAr: 'الأدوية ببساطة',
-      subtitleEn: '',
-      subtitleAr: '',
+      subtitleEn: 'Five classes do most of the work. Knowing what each is for makes the side effects less frightening and the adherence better.',
+      subtitleAr: 'خمسة أصناف تقوم بمعظم العمل. معرفة غرض كل واحد تجعل الأعراض الجانبية أقل إخافة والالتزام أفضل.',
       items: [
         Item(
           titleEn: 'ACE inhibitors and ARBs: the cough and the potassium',
